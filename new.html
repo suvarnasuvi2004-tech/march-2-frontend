@@ -1,0 +1,48 @@
+<html>
+  <head>
+    <style>
+      .btn:hover {
+        /*pseudo class and pseudo element when we move cursor on button it change the colour*/
+        background-color: blue;
+      }
+      .heading:hover {
+        font-size: 100px;
+      }
+      li:nth-child(2n + 1) {
+        background-color: yellow;
+      }
+      p::first-line {
+        /* font-size: 200px; /* we used this to create the first letter bigger size*/
+        /*background-color: yellow; /* we used this for first letter color what color we want */
+        background-color: yellow;
+      }
+      p::selection {
+        background-color: gray; /*when we select the words or sentence it give the color fo gray*/
+      }
+    </style>
+  </head>
+  <body>
+    <button class="btn">Button</button>
+    <h1 class="heading">hello world</h1>
+    <ul>
+      <li>heading 1</li>
+      <li>heading 2</li>
+      <li>heading 3</li>
+      <li>heading 4</li>
+      <li>heading 5</li>
+      <li>heading 6</li>
+      <li>heading 7</li>
+      <li>heading 8</li>
+      <li>heading 9</li>
+    </ul>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis
+      similique omnis officia. Fuga dicta architecto consequuntur cumque harum.
+      Perspiciatis eos, quisquam veniam animi aperiam necessitatibus eveniet in
+      aliquam vitae. Pariatur. Lorem ipsum dolor sit amet consectetur
+      adipisicing elit. Placeat harum nisi laboriosam voluptatibus qui veniam
+      odio facere corporis laudantium, amet dolores nulla dicta eius nihil? Fuga
+      maxime esse eum autem.
+    </p>
+  </body>
+</html>
